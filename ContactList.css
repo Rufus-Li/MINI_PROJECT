@@ -1,0 +1,76 @@
+.contactlist {
+  background: #0d1117;
+  color: #fff;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  padding: 1rem;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  font-weight: bold;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #30363d;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.contact-item:hover {
+  background: #21262d;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.contact-info {
+  flex: 1;
+}
+
+.contact-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.time {
+  font-size: 0.8rem;
+  color: #8b949e;
+}
+
+.message {
+  font-size: 0.9rem;
+  color: #c9d1d9;
+  margin-top: 2px;
+}
+
+.contact-item.spam .message {
+  color: #ff5555;
+}
+
+.warning {
+  margin-left: 10px;
+  color: #ff5555;
+  font-size: 1.2rem;
+}
